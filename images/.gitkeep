@@ -1,0 +1,9 @@
+klasifikasi-pinjaman-online-knn/
+├── README.md
+├── Klasifikasi_Pinjaman_KNN.ipynb
+├── dataset_pinjaman_online.csv
+├── model_knn_pinjaman.pkl
+├── requirements.txt
+└── images/
+    ├── .gitkeep
+    └── confusion_matrix.png
