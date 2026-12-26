@@ -71,6 +71,12 @@ Evaluasi dilakukan menggunakan beberapa metrik:
 
 Hasil evaluasi akan didokumentasikan berdasarkan hasil pengujian aktual.
 
+### Confusion Matrix
+
+![Confusion Matrix KNN](images/confusion_matrix.png)
+
+
+
 ### 7. Struktur Proyek
 
 ```text
