@@ -75,6 +75,10 @@ Hasil evaluasi akan didokumentasikan berdasarkan hasil pengujian aktual.
 
 ![Confusion Matrix KNN](images/confusion_matrix.png)
 
+### Grafik Evaluasi Model KNN
+
+![Grafik Evaluasi KNN](images/evaluasi_knn.png)
+
 
 
 ### 7. Struktur Proyek
@@ -94,3 +98,11 @@ klasifikasi-pinjaman-online-knn/
 Proyek ini merupakan penerapan algoritma K-Nearest Neighbor dalam bidang Artificial Intelligence untuk melakukan klasifikasi kelayakan pengajuan pinjaman online.
 
 Dataset yang digunakan merupakan data simulasi dan model ini ditujukan untuk pembelajaran, bukan sebagai sistem penilaian kredit nyata.
+
+## Author
+
+**Michael Simatupang**
+
+Artificial Intelligence Project
+
+Computer Science Student
